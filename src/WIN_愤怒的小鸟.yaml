@@ -1,0 +1,67 @@
+$schema: Dialog
+
+对话:
+  标题: 愤怒的小鸟
+      
+  人物列表:
+    - 姓名: 吴枫
+      地址: https://res.pandateacher.com/QKNAE4A61668520897794.jpg
+  内容:   
+  - 发言:
+       谁: 吴枫
+       说:
+       - 欢迎来到《愤怒的小鸟》的游戏现场。
+       - 这是给你的👉<a href="https://res.pandateacher.com/Q18XBDU41673513787098.zip"target="_blank"><strong><font color=0000FF>游戏包</strong></font></a>，请点击下载。
+       - 接下来，我就来带着你一起来玩这款《愤怒的小鸟》。
+       - ➡️ 首先，请将刚才下载的压缩包，右键进行**解压**。【ps.解压方法一定要选择**解压到当前文件夹**，要不然后面可能会出错。】
+       - ➡️ 然后，将解压后的文件夹拖进 VSCode 。
+       - ➡️ 接着，我们点击左侧的 **main.py** 文件，然后点击**右上角**的运行按钮。
+       - 是不是发现报错了？
+  - 图片:
+      地址: https://static.pandateacher.com/x_y29ABtkzFtCkueJXZqm.png
+  - 发言:
+      谁: 吴枫
+      说:
+      - 可以看到，这里提示我们【No module named 'pygame'】，意思是我们缺少了 pygame 这个模块。
+      - 也就是说，这里我们需要像之前教计算机讲话时，安装 pyttsx3 模块一样，安装 pygame 。
+      - 那么，你还记得之前我们是怎么安装 pyttsx3 模块的吗？
+  - 发言:
+      谁: 吴枫
+      说:
+      - |
+       我们当时只用了一行代码：
+       ```python
+        pip install pyttsx3 -i https://pypi.tuna.tsinghua.edu.cn/simple
+        ```
+      - 猜猜看，如果我们想要安装 pygame 模块，要怎么写呢？
+      - |
+       其实只需要把上面代码里的 pyttsx3 换成 pygame 就可以了：
+       ```python
+        pip install pygame -i https://pypi.tuna.tsinghua.edu.cn/simple
+        ```
+      - 现在，来看我是怎么操作的：
+
+  - 视频:
+      地址: https://res.pandateacher.com/LCBVPFWG1669885984942.mp4
+  - 发言:
+      谁: 吴枫
+      说:
+      - 知道怎么操作的了吗？我们需要把上面这行代码复制到**下面框选的区域**，然后回车就可以了。
+
+  - 图片:
+      地址: https://res.pandateacher.com/P32NR6441673495711991.png
+  - 发言:
+      谁: 吴枫
+      说:
+      - 当 pygame 模块安装完成后，再次点击**右上角**的运行按钮。
+      - 你就会发现游戏运行成功了。
+
+  - 图片:
+      地址: https://static.pandateacher.com/naT2Cc7vS81QuuHp-lzoA.png
+  - 发言:
+      谁: 吴枫
+      说:
+      - 点击第一个按钮，你就可以开始玩耍了。
+      - 不过，虽然你对这个游戏已经不陌生了，这里我还是简单说一下游戏规则。
+      - 🔆 你需要将弹弓上的小鸟弹出去，砸到绿色的肥猪，将肥猪全部砸到就能过关。
+      - 好了，那就开始玩耍吧。

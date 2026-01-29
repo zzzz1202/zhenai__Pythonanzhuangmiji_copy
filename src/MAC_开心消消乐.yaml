@@ -1,0 +1,67 @@
+$schema: Dialog
+
+对话:
+  标题: 开心消消乐
+      
+  人物列表:
+    - 姓名: 吴枫
+      地址: https://res.pandateacher.com/QKNAE4A61668520897794.jpg
+  内容:   
+
+
+  - 发言:
+      谁: 吴枫
+      说:
+            - 欢迎来到《开心消消乐》的游戏现场。
+            - 这是给你的👉<a href="https://res.pandateacher.com/4开心消消乐.zip"target="_blank"><strong><font color=0000FF>游戏包</strong></font></a>，请点击下载。
+            - ➡️ 首先，请将刚才下载的压缩包，右键进行**解压**。【ps.解压方法一定要选择**解压到当前文件夹**，要不然后面可能会出错。】
+            - ➡️ 然后，将解压后的文件夹，拖进VSCode。
+            - ➡️ 接着，我们点击左侧的**main.py**文件，然后点击**右上角**的运行按钮。
+            - 是不是发现报错了？
+  - 图片:
+      地址: https://static.pandateacher.com/CzWVQ0U_ydh2pcBLc-1Z3.png
+  - 发言:
+      谁: 吴枫
+      说:
+      - 可以看到，这里提示我们【No module named 'pygame'】，意思是我们缺少了pygame这个模块。
+      - 也就是说，这里我们需要像之前教计算机讲话时，安装pyttsx3模块一样，安装pygame。
+            - 那么，你还记得之前我们是怎么安装pyttsx3模块的吗？
+  - 发言:
+      谁: 吴枫
+      说:
+      - |
+       我们当时只用了一行代码：
+       ```python
+        pip3 install pyttsx3 -i https://pypi.tuna.tsinghua.edu.cn/simple
+        ```
+      - 猜猜看，如果我们想要安装pygame模块，要怎么写呢？
+      - |
+       其实只需要把上面代码里的pyttsx3换成pygame就可以了：
+       ```python
+        pip3 install pygame -i https://pypi.tuna.tsinghua.edu.cn/simple
+        ```
+      - 现在，来看我是怎么操作的：
+
+  - 视频:
+      地址: https://res.pandateacher.com/EKOIZS2A1669886217812.mp4
+  - 发言:
+      谁: 吴枫
+      说:
+      - 知道怎么操作的了吗？我们需要把上面这行代码复制到【下面框选的区域】，然后回车就可以了。
+
+  - 图片:
+      地址: https://static.pandateacher.com/G60kr2RptLzp2Xz8v6E-j.png
+  - 发言:
+      谁: 吴枫
+      说:
+      - 当pygame模块安装完成后，再次点击**右上角**的运行按钮。
+      - 你就会发现游戏运行成功了。
+
+  - 图片:
+      地址: https://static.pandateacher.com/hBOLS7vfERAqtm0Vj-mj2.png
+  - 发言:
+      谁: 吴枫
+      说:
+      - 不过，虽然你对这个游戏已经不陌生了，这里我还是简单说一下游戏规则。
+      - 🔆 只有将**三个颜色**相同的图案连成一条直线，才可以消除。
+      - 好了，那就开始玩耍吧。

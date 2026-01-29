@@ -1,0 +1,88 @@
+$schema: Dialog
+
+对话:
+  标题: 开心消消乐
+      
+  人物列表:
+    - 姓名: 吴枫
+      地址: https://res.pandateacher.com/QKNAE4A61668520897794.jpg
+  内容:   
+ 
+  - 发言:
+       谁: 吴枫
+       说:
+        - 这里就是云桌面的学习界面。
+        - 你可以很方便的在左侧查看操作步骤，同时在右侧进行实操。
+        - 我们将在云端的 Windows 电脑完成 Python 运行环境的安装。
+
+  - 云桌面上传:
+      云桌面id: dt-jYMgBbqX 
+      文件名: 开心消消乐
+      链接: https://res.pandateacher.com/HR8JRPTQ1672828052957.zip
+      
+  - 旁白: 点击【上传至云桌面】
+
+  - 发言:
+      谁: 吴枫
+      说:
+        - 这是你将要使用的代码文件，点击上传文件夹，系统会自动帮助你解压至云桌面。
+  - 图片:
+      地址: https://res.pandateacher.com/1WZ9Z2FP1670322145589.jpg
+  - 发言:
+      谁: 吴枫
+      说:
+        - 你一定要等待它解压完成后，再使用 VS Code 打开文件夹。
+  - 图片:
+      地址: https://res.pandateacher.com/QG84PR541673511167231.png
+  - 发言:
+       谁: 吴枫
+       说:
+        - ➡️ 接着，我们点击左侧的 **main.py** 文件，然后点击**右上角**的运行按钮。
+        - 是不是发现报错了？
+  - 图片:
+      地址: https://static.pandateacher.com/PNADqNSc7SIDBaKWRqBTh.png
+  - 发言:
+      谁: 吴枫
+      说:
+       - 可以看到，这里提示我们【No module named 'pygame'】，意思是我们缺少了 pygame 这个模块。
+       - 也就是说，这里我们需要像之前教计算机讲话时，安装 pyttsx3 模块一样，安装 pygame 。
+       - 那么，你还记得之前我们是怎么安装 pyttsx3 模块的吗？
+  - 发言:
+      谁: 吴枫
+      说:
+       - |
+        我们当时只用了一行代码：
+        ```python
+         pip install pyttsx3 -i https://pypi.tuna.tsinghua.edu.cn/simple
+         ```
+       - 猜猜看，如果我们想要安装 pygame 模块，要怎么写呢？
+       - |
+        其实只需要把上面代码里的 pyttsx3 换成 pygame 就可以了：
+        ```python
+         pip install pygame -i https://pypi.tuna.tsinghua.edu.cn/simple
+         ```
+       - 现在，来看我是怎么操作的：
+
+  - 视频:
+      地址: https://res.pandateacher.com/LCBVPFWG1669885984942.mp4
+  - 发言:
+      谁: 吴枫
+      说:
+       - 知道怎么操作的了吗？我们需要把上面这行代码复制到**下面框选的区域**，然后回车就可以了。
+
+  - 图片:
+      地址: https://res.pandateacher.com/P32NR6441673495711991.png
+  - 发言:
+      谁: 吴枫
+      说:
+      - 当 pygame 模块安装完成后，再次点击**右上角**的运行按钮。
+      - 你就会发现游戏运行成功了。
+
+  - 图片:
+      地址: https://static.pandateacher.com/t3jY6jmo7M7W-L4RX1kAs.png
+  - 发言:
+      谁: 吴枫
+      说:
+       - 不过，虽然你对这个游戏已经不陌生了，这里我还是简单说一下游戏规则。
+       - 🔆 只有将'三个颜色'相同的图案连成一条直线，才可以消除。
+       - 好了，那就开始玩耍吧。

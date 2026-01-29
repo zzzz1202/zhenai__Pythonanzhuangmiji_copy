@@ -1,0 +1,126 @@
+$schema: Dialog
+
+对话:
+  标题: VSCode编辑器安装
+
+  大纲列表:
+    - 标题: 1.下载安装包
+      等级: 1
+    - 标题: 2.开始安装
+      等级: 1
+    - 标题: 3.安装中文插件
+      等级: 1
+    - 标题: 4.运行两行代码
+      等级: 1
+
+  人物列表:
+    - 姓名: 吴枫
+      地址: https://res.pandateacher.com/QKNAE4A61668520897794.jpg
+  内容:   
+  - 发言:
+      谁: 吴枫
+      说:
+      - 好的，让我们正式开始吧。请跟随下图的**实现步骤**逐一完成。
+      - 一定要记得看清楚步骤的细节提示！！这个非常重要！！
+  
+
+  - 大纲:
+      标题: 1.下载安装包
+      等级: 1   
+  - 发言:
+      谁: 吴枫
+      说:
+      - 现在点击右边👉<a href="https://res.pandateacher.com/VSCode-darwin-universal.zip"target="_blank"><strong><font color=0000FF>这个链接</strong></font></a>你就可以下载安装包了。
+      - 这个安装包可能有点大，趁着电脑下载的时候，你可以休息一会儿。
+
+  - 大纲:
+      标题: 2.开始安装
+      等级: 1
+  - 发言:
+      谁: 吴枫
+      说:
+      - 怎么样？下载好了吗？接下来就到安装环节了。
+      - 我们找到刚才下载的文件，点开，你会发现**你的mac电脑直接帮你安装好了**。
+  - 图片:
+      地址: https://static.pandateacher.com/yQjMoZKKWgBaw8e3TXcOi.png
+  - 发言:
+      谁: 吴枫
+      说:
+      - 点击【打开】，你就能进入VSCode编辑器了。
+  - 大纲:
+      标题: 3.安装中文插件
+      等级: 1
+  - 发言:
+      谁: 吴枫
+      说:
+      - 不过，看到打开后的页面，你可能有点懵：怎么全是英语的？这哪看的懂？
+  - 图片: 
+      地址: https://static.pandateacher.com/0cRrhnZO6YZ87imef5GUE.png
+  - 发言:
+      谁: 吴枫
+      说:
+      - 不要担心，我们现在做的就是让这个软件页面从英语变成汉语，也就是**汉化**。
+      - ➡️ 点击左边的**拓展图标**，然后搜索**Chinese**
+      - ➡️ 选择第一个点击**Install**安装
+      - 然后，它会在**右下角**提醒你Restart（也就是重启），点击【确定】就可以了。
+      - 当然，你也可以看看我是怎么操作的：
+  - 视频:
+      地址: https://res.pandateacher.com/IXQHMHZN1670225272923.mp4
+  - 发言:
+      谁: 吴枫
+      说:
+      - 到这里，我们已经顺利安装完VSCode编辑器了。
+  - 大纲:
+      标题: 4.运行两行代码
+      等级: 1
+  - 发言:
+      谁: 吴枫
+      说:
+      - 获得了趁手的工具，我们来尝试一下编辑器有多好用吧。
+      - 操作之前，先来看一下我的视频演示。
+  - 视频:
+      地址: https://res.pandateacher.com/PVOM8MI21670225465380.mp4
+  - 发言:
+      谁: 吴枫
+      说:
+       - |
+         这里我们首先要通过VSCode打开一个文件夹。
+         *  1️⃣ 在桌面新建一个文件夹，任意命名
+         *  2️⃣ 然后将文件夹拖拽到VSCode图标上
+  - 图片:
+      地址: https://static.pandateacher.com/m5Kn_AJYvW3S_LgsMDCcC.png
+  - 发言:
+      谁: 吴枫
+      说:
+      - 现在点击【新建】，命名为1.py，这时会发现**右下角**提醒你安装Python拓展。
+  - 图片:
+      地址: https://static.pandateacher.com/7rUbRvVLoIJNB_iaCXykm.png
+  - 发言:
+      谁: 吴枫
+      说:
+      - 点击安装，耐心等待一两分钟~
+  - 图片:
+      地址: https://static.pandateacher.com/ZD6YNX9C3hMSrTLIEc6YO.png
+  - 发言:
+      谁: 吴枫
+      说:
+      - |
+       安装完成后，把下面两行代码复制过去，点击**右上角**的播放按钮，就可以运行了。
+       ```python
+        import pyttsx3
+        pyttsx3.speak('6点55分')
+        ```
+  - 图片:
+      地址: https://static.pandateacher.com/Zl3tOEyWpTMJJDL9WZ5hg.png
+  - 发言:
+      谁: 吴枫
+      说:
+      - 是不是听到了“6点55分”？
+      - 当然，如果你愿意，你依然可以把里面的文字【6点55分】变成任何文字（英语也可以的），然后点击运行。
+      - 有没有发现在VScode里写代码要比之前我们在命令窗口直接写方便多了？
+  - 图片:
+      地址: https://static.pandateacher.com/WI1oQaYNLm_5D2_YYX7fu.png
+  - 发言:
+      谁: 吴枫
+      说:
+      - 那么，到这里，VSCode编辑器的安装就告一段落了。
